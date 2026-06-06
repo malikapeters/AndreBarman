@@ -1,0 +1,53 @@
+commit 4a744f7f722085e54c9c2055fefe482a3b56f77a (HEAD -> main)
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Thu May 9 16:27:15 2024 +0200
+
+    Changed queueSorter method to sort queue based on the drink which takes the least amount of time
+
+commit 8add8d5b8a37a1aab38dc7456d9165e7dbc87a6b
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Wed May 8 19:16:08 2024 +0200
+
+    Changed orderQueue to hold elements of type Queue<DrinkOrder>
+
+commit 1e403930dfba603a2a7b2d7bc6b1f5e476bdaf8d
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Wed May 8 19:04:24 2024 +0200
+
+    Changed linked list to a Map to store the patron ID along with their order size
+
+commit 40530bade328e9a956e56c4595146d189f0ed5cb
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 23:00:54 2024 +0200
+
+    Called queueSorter before for-loop to ensure queue is sorted before iterations begin
+
+commit 5a5470a17cb3af544e7b004d00492af6ba88136f
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 21:24:20 2024 +0200
+
+    Initialised another orderQueue
+
+commit 6678ea6f2c53410f026e0374f6ecd8190d77ac77
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 20:03:56 2024 +0200
+
+    Removed previously added initialiser parameter
+
+commit ae1aa0c6997e1e927624e3cd28cf369785cb8572
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 20:01:53 2024 +0200
+
+    Changed sortQueue method to queueSorter
+
+commit 1e3faa907e90e44ca9261bfb752085ab6ffc4938
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 18:53:52 2024 +0200
+
+    Added sortQueue method
+
+commit c75bbb59a3dfe135a024f155f6ce80f2a168177b
+Author: malika peters <malikapeters11@gmail.com>
+Date:   Tue May 7 18:36:19 2024 +0200
+
+    Included code for metrics TurnAround, Waiting, and Response time
